@@ -44,7 +44,9 @@ known-first-party = ["bot", "database"]
 
 [tool.ty.rules]
 missing-argument = "ignore"
-unresolved-attribute = "ignore"
+# Preserve the existing policy after ty split unresolved-attribute into two rules.
+missing-attribute = "ignore"
+missing-union-attribute = "ignore"
 invalid-argument-type = "ignore"
 
 [project.scripts]
